@@ -1,5 +1,5 @@
 #ifndef MyAppVersion
-#define MyAppVersion "1.1.4.0"
+#define MyAppVersion "1.1.4.1"
 #endif
 #ifndef MyOutputDir
 #define MyOutputDir "Installer"
@@ -28,6 +28,7 @@ ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
 #endif
 SetupIconFile=Assets\AppIcon.ico
+LicenseFile=LICENSE
 PrivilegesRequired=admin
 DisableWelcomePage=no
 

@@ -110,3 +110,8 @@ dotnet run
 
 * **MSIX パッケージのビルド**: `powershell .\build_msix.ps1`
 * **Inno Setup インストーラーの作成**: `powershell .\build_installer.ps1`
+
+## ライセンス / License
+
+本ソフトウェアは [MIT License](LICENSE) の下で公開されています。
+Copyright (c) 2026 Tomokazu Kizawa
